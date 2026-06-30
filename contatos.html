@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>São Thomé das Letras - Contato</title>
+  <link rel="icon" href="fotos/mapa.png">
+  <link rel="stylesheet" href="CSS/style-contato.css">
+</head>
+<body>
+
+  <header class="site-header-simples">
+    <h1 class="site-title">São Thomé das Letras</h1>
+    <nav class="site-nav">
+      <a href="index.html">Início</a>
+      <a href="pontos.html">Pontos Turísticos</a>
+      <a href="gastronomia-cultura.html">Gastronomia & Cultura</a>
+      <a href="eventos-curiosidades.html">Eventos & Curiosidades</a>
+      <a href="contatos.html" aria-current="page">Contatos</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+
+    <div class="section-contato">
+      <h2>Entre em contato e descubra mais</h2>
+      <hr>
+      <h3>Preencha o formulário abaixo</h3>
+
+      <form method="post" class="contato-form">
+
+        <label for="nome">Nome</label>
+        <input type="text" name="nome" id="nome" required
+        placeholder="Digite seu nome">
+
+        <label for="email">E-mail</label>
+        <input type="email" name="email" id="email" required
+        placeholder="Digite seu e-mail">
+
+        <label for="telefone">Telefone</label>
+        <input type="tel" name="telefone" id="telefone"
+        placeholder="(00) 00000-0000">
+
+        <label for="mensagem">Mensagem</label>
+        <textarea name="mensagem" id="mensagem"
+        placeholder="Escreva sua mensagem aqui..." required></textarea>
+
+        <label for="imagem">Envie fotos da cidade</label>
+        <input type="file" name="imagem" id="imagem" accept="image/*">
+
+        <fieldset>
+          <legend>Avalie sua experiência com a cidade</legend>
+          <label><input type="radio" name="avaliacao" value="5" required> ★★★★★ Excelente</label>
+          <label><input type="radio" name="avaliacao" value="4"> ★★★★☆ Muito bom</label>
+          <label><input type="radio" name="avaliacao" value="3"> ★★★☆☆ Bom</label>
+          <label><input type="radio" name="avaliacao" value="2"> ★★☆☆☆ Regular</label>
+          <label><input type="radio" name="avaliacao" value="1"> ★☆☆☆☆ Ruim</label>
+        </fieldset>
+
+        <label for="como-conheceu">Como você conheceu a cidade?</label>
+        <select name="como-conheceu" id="como-conheceu">
+          <option value="">Selecione...</option>
+          <option value="redes-sociais">Redes sociais</option>
+          <option value="indicacao">Indicação de amigos</option>
+          <option value="google">Google</option>
+          <option value="tv">TV / Documentário</option>
+          <option value="outro">Outro</option>
+        </select>
+
+        <button type="submit" class="btn-enviar">Enviar mensagem</button>
+
+      </form>
+    </div>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="eventos-curiosidades.html">← Eventos & Curiosidades</a>
+    <a href="index.html">Início →</a>
+  </nav>
+
+  <footer class="site-footer">
+    <p>Guia Turístico de São Thomé das Letras · Sul de Minas Gerais</p>
+  </footer>
+
+</body>
+</html>

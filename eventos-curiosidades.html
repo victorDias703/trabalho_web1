@@ -3,89 +3,108 @@
 <head>
   <meta charset="UTF-8"/>
   <title>São Thomé das Letras - Eventos & Curiosidades</title>
+  <link rel="icon" href="fotos/mapa.png">
+  <link rel="stylesheet" href="CSS/style-eventos.css">
 </head>
 <body>
 
-  <header>
-    <h1>São Thomé das Letras</h1>
-    <nav>
+  <header class="site-header-simples">
+    <h1 class="site-title">São Thomé das Letras</h1>
+    <nav class="site-nav">
       <a href="index.html">Início</a>
       <a href="pontos.html">Pontos Turísticos</a>
       <a href="gastronomia-cultura.html">Gastronomia & Cultura</a>
-      <a href="eventos-curiosidades.html">Eventos & Curiosidades</a>
+      <a href="eventos-curiosidades.html" aria-current="page">Eventos & Curiosidades</a>
+      <a href="contatos.html">Contatos</a>
     </nav>
   </header>
 
-  <main>
+  <main class="site-main">
 
-    <h2>Eventos &amp; Curiosidades</h2>
-    <p>Festivais, mistérios e segredos da cidade mais enigmática de Minas.</p>
+    <div>
+      <h2 class="page-title"></h2>
+      <p class="page-intro">Festivais, mistérios...</p>
+    </div>
 
-    <section>
+    <section class="section-eventos">
       <h3>Eventos</h3>
 
-      
-        <h4>Festival de Inverno</h4>
-        <p>Realizado em julho, o Festival de Inverno de São Thomé das Letras é o maior evento cultural da cidade. Durante uma semana, o centro histórico se transforma em um grande palco a céu aberto com shows de música ao vivo, apresentações de dança, exposições de arte, oficinas e gastronomia. O frio característico do inverno mineiro cria uma atmosfera aconchegante e mágica que atrai milhares de visitantes.</p>
-        <p><strong>Época:</strong> Julho</p>
-      
+      <div class="evento-card">
+        <span class="evento-epoca">Julho</span>
+        <div class="evento-corpo">
+          <h4>Festival de Inverno</h4>
+          <img src="fotos/festival.webp" alt="Festival de Inverno de São Thomé das Letras">
+          <p>Realizado em julho, o Festival de Inverno de São Thomé das Letras é o maior evento cultural da cidade. Durante uma semana, o centro histórico se transforma em um grande palco a céu aberto com shows de música ao vivo, apresentações de dança, exposições de arte, oficinas e gastronomia. O frio característico do inverno mineiro cria uma atmosfera aconchegante e mágica que atrai milhares de visitantes.</p>
+        </div>
+      </div>
 
-      
-        <h4>Encontro Holístico e Espiritual</h4>
-        <p>Um dos eventos mais característicos da cidade, reúne praticantes de meditação, xamanismo, astrologia, reiki e diversas outras tradições espirituais e terapias alternativas. O encontro inclui rodas de conversa, cerimônias, retiros e feiras de produtos naturais e artesanais. Acontece geralmente em datas próximas a equinócios e solstícios.</p>
-        <p><strong>Época:</strong> Março e Setembro</p>
-      
+      <div class="evento-card">
+        <span class="evento-epoca">Mar / Set</span>
+        <div class="evento-corpo">
+          <h4>Encontro Holístico e Espiritual</h4>
+          <img src="fotos/encontro-ufologico.jpg" alt="encontro holístico e espiritual">
+          <p>Um dos eventos mais característicos da cidade, reúne praticantes de meditação, xamanismo, astrologia, reiki e diversas outras tradições espirituais e terapias alternativas. O encontro inclui rodas de conversa, cerimônias, retiros e feiras de produtos naturais e artesanais. Acontece geralmente em datas próximas a equinócios e solstícios.</p>
+        </div>
+      </div>
 
-      
-        <h4>Festa de São Tomé Apóstolo</h4>
-        <p>A festa religiosa em homenagem ao padroeiro da cidade é celebrada com missas, procissões pelas ruas de pedra, quermesses e apresentações folclóricas. É uma das tradições mais antigas da cidade, que mistura devoção católica com a hospitalidade do povo mineiro.</p>
-        <p><strong>Época:</strong> 3 de julho</p>
-      
+      <div class="evento-card">
+        <span class="evento-epoca">3 de Julho</span>
+        <div class="evento-corpo">
+          <h4>Festa de São Tomé Apóstolo</h4>
+          <img src="fotos/apóstolo.jpg" alt="Festa de São Tomé Apóstolo">
+          <p>A festa religiosa em homenagem ao padroeiro da cidade é celebrada com missas, procissões pelas ruas de pedra, quermesses e apresentações folclóricas. É uma das tradições mais antigas da cidade, que mistura devoção católica com a hospitalidade do povo mineiro.</p>
+        </div>
+      </div>
 
-      
-        <h4>Feira de Artesanato e Produtos Naturais</h4>
-        <p>Todo fim de semana, a Praça da Matriz recebe artesãos, agricultores e pequenos produtores locais que expõem esculturas em pedra, bijuterias, roupas, temperos, doces artesanais, plantas medicinais e muito mais. É o melhor lugar para levar uma lembrança genuína da cidade.</p>
-        <p><strong>Quando:</strong> Sábados e domingos</p>
-      
+      <div class="evento-card">
+        <span class="evento-epoca">Fins de semana</span>
+        <div class="evento-corpo">
+          <h4>Feira de Artesanato e Produtos Naturais</h4>
+          <img src="fotos/feira.webp" alt="Feira de artesanato de São Thomé das Letras">
+          <p>Todo fim de semana, a Praça da Matriz recebe artesãos, agricultores e pequenos produtores locais que expõem esculturas em pedra, bijuterias, roupas, temperos, doces artesanais, plantas medicinais e muito mais. É o melhor lugar para levar uma lembrança genuína da cidade.</p>
+        </div>
+      </div>
+
     </section>
 
-    <section>
+    <section class="section-curiosidades">
       <h3>Curiosidades</h3>
 
-      
+      <div class="curiosidade-item">
         <h4>O Mistério das Letras nas Pedras</h4>
         <p>O nome "São Thomé das Letras" vem de inscrições rupestres encontradas nas pedras da região que parecem formar letras e símbolos ainda não completamente decifrados pelos arqueólogos. Algumas teorias sugerem que são registros de povos indígenas pré-colombianos; outras especulam origens ainda mais antigas e misteriosas. Essas inscrições são visíveis em algumas rochas acessíveis ao público.</p>
-      
+      </div>
 
-      
+      <div class="curiosidade-item">
         <h4>A Lenda de Agharta</h4>
         <p>Uma das lendas mais famosas da cidade conta que sob a Serra de São Tomé existe a entrada para "Agharta", uma civilização subterrânea avançada que teria sobrevivido a grandes catástrofes na Terra. A Gruta do Sobradinho seria um dos portais de acesso. Independente da veracidade, essa lenda atrai pesquisadores, curiosos e buscadores espirituais de todo o mundo.</p>
-      
+      </div>
 
-      
+      <div class="curiosidade-item">
         <h4>Avistamentos de OVNIs</h4>
         <p>São Thomé das Letras é famosa no Brasil pelos relatos de avistamentos de OVNIs e fenômenos inexplicáveis no céu. Moradores e visitantes relatam luzes estranhas, objetos luminosos e movimentos aéreos inexplicáveis, especialmente nas noites de lua nova. A cidade já foi tema de documentários e programas de televisão sobre o fenômeno OVNI no Brasil.</p>
-      
+      </div>
 
-      
+      <div class="curiosidade-item">
         <h4>Casas de Pedra Centenárias</h4>
         <p>Quase todas as construções históricas do centro da cidade foram erguidas com pedras de quartzito extraídas manualmente das montanhas ao redor. Algumas dessas casas têm mais de 200 anos e ainda estão em perfeito estado de conservação, graças à durabilidade excepcional da pedra local. O conjunto arquitetônico é único no Brasil e já foi alvo de pedidos de tombamento como patrimônio histórico nacional.</p>
-      
+      </div>
 
-      
+      <div class="curiosidade-item">
         <h4>Energia Telúrica</h4>
         <p>Muitos visitantes relatam sentir uma energia especial ao chegar na cidade — sensação de calma, clareza mental e bem-estar intensificado. Estudiosos de geobiologia atribuem isso às altas concentrações de quartzo nas pedras locais, que funcionariam como condutores ou amplificadores de energia eletromagnética da Terra.</p>
-      
+      </div>
+
     </section>
 
   </main>
 
-  <nav>
+  <nav class="bottom-nav">
     <a href="gastronomia-cultura.html">← Gastronomia & Cultura</a>
-    <a href="index.html">Voltar ao Início →</a>
+    <a href="contatos.html">Contatos →</a>
   </nav>
 
-  <footer>
+  <footer class="site-footer">
     <p>Guia Turístico de São Thomé das Letras · Sul de Minas Gerais</p>
   </footer>
 

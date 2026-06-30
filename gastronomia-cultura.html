@@ -3,75 +3,116 @@
 <head>
   <meta charset="UTF-8"/>
   <title>São Thomé das Letras - Gastronomia & Cultura</title>
+  <link rel="icon" href="fotos/mapa.png">
+  <link rel="stylesheet" href="CSS/style-gastronomia.css">
 </head>
 <body>
 
-  <header>
-    <h1>São Thomé das Letras</h1>
-    <nav>
+  <header class="site-header-simples">
+    <h1 class="site-title">São Thomé das Letras</h1>
+    <nav class="site-nav">
       <a href="index.html">Início</a>
       <a href="pontos.html">Pontos Turísticos</a>
-      <a href="gastronomia-cultura.html">Gastronomia & Cultura</a>
+      <a href="gastronomia-cultura.html" aria-current="page">Gastronomia & Cultura</a>
       <a href="eventos-curiosidades.html">Eventos & Curiosidades</a>
+      <a href="contatos.html">Contatos</a>
     </nav>
   </header>
 
-  <main>
+  <main class="site-main">
 
-    <h2>Gastronomia & Cultura</h2>
-    <p>Da cozinha mineira às artes da pedra.</p>
+    <div>
+      <h2 class="page-title">Gastronomia & Cultura</h2>
+      <p class="page-intro">Da cozinha mineira às artes da pedra.</p>
+    </div>
 
-    <section>
+    <section class="section-gastronomia">
       <h3>Gastronomia</h3>
 
-      
+      <div class="gastro-intro">
         <h4>Culinária Mineira com Alma Natureba</h4>
+        <img src="fotos/Parrilla-del-Brujo.jpg" alt="Prato típico de São Thomé das Letras com influência natureba">
         <p>A gastronomia de São Thomé das Letras é uma fusão única entre a cozinha tradicional mineira e a influência da comunidade alternativa e natureba que habita a cidade. É muito comum encontrar restaurantes que servem desde o clássico feijão tropeiro com torresmo até pratos vegetarianos e veganos elaborados com ingredientes orgânicos cultivados na região.</p>
-      
+      </div>
 
-      
-        <h4>Pratos Típicos</h4>
-        <ul>
-          <li><strong>Feijão Tropeiro:</strong> O prato mais tradicional de Minas, feito com feijão, farinha de mandioca, bacon, linguiça e ovos mexidos.</li>
-          <li><strong>Frango Caipira:</strong> Criado solto nas fazendas da região, preparado com temperos caseiros e servido com arroz de pequi na temporada.</li>
-          <li><strong>Pão de Queijo Artesanal:</strong> Feito com queijo minas curado da região, vendido fresco nas padarias e bistrôs da cidade.</li>
-          <li><strong>Doces de Leite e Goiabada:</strong> Produção artesanal das fazendas locais, disponíveis em feiras e lojas de produtos naturais.</li>
-        </ul>
-      
+      <h4 class="pratos-titulo">Pratos Típicos</h4>
+      <div class="pratos-grid">
 
-      
+        <div class="prato-card">
+          <img src="fotos/feijao-tropeiro-mineiro-00.webp" alt="Feijão tropeiro mineiro">
+          <div class="prato-card-corpo">
+            <strong>Feijão Tropeiro</strong>
+            <p>O prato mais tradicional de Minas, feito com feijão, farinha de mandioca, bacon, linguiça e ovos mexidos.</p>
+          </div>
+        </div>
+
+        <div class="prato-card">
+          <img src="fotos/frango-caipira.jpg" alt="Frango caipira">
+          <div class="prato-card-corpo">
+            <strong>Frango Caipira</strong>
+            <p>Criado solto nas fazendas da região, preparado com temperos caseiros e servido com arroz de pequi na temporada.</p>
+          </div>
+        </div>
+
+        <div class="prato-card">
+          <img src="fotos/Pao-de-queijo-1.webp" alt="Pão de queijo artesanal">
+          <div class="prato-card-corpo">
+            <strong>Pão de Queijo Artesanal</strong>
+            <p>Feito com queijo minas curado da região, vendido fresco nas padarias e bistrôs da cidade.</p>
+          </div>
+        </div>
+
+        <div class="prato-card">
+          <img src="fotos/doce-de-leite-e-goiabada.webp" alt="Doces de leite e goiabada">
+          <div class="prato-card-corpo">
+            <strong>Doces de Leite e Goiabada</strong>
+            <p>Produção artesanal das fazendas locais, disponíveis em feiras e lojas de produtos naturais.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="gastro-bistro">
+        <img src="fotos/thome-cafe.jpg" alt="Cafeteria em São Thomé das Letras">
         <h4>Cafés e Bistrôs</h4>
         <p>O centro histórico é repleto de charmosos cafés e bistrôs instalados em casas de pedra centenárias. Nesses espaços é possível tomar um café coado mineiro acompanhado de bolos caseiros, experimentar sucos de frutas da região ou provar chás de ervas medicinais colhidas na serra. A atmosfera é sempre acolhedora e despojada.</p>
-      
+      </div>
     </section>
 
-    <section>
+    <section class="section-cultura">
       <h3>Cultura</h3>
 
-      
-        <h4>Artesanato em Pedra</h4>
-        <p>O artesanato local é fortemente marcado pelo uso da pedra-quartzito, o mesmo material que compõe as casas e ruas da cidade. Artesãos locais esculpem esculturas, porta-retratos, vasos, bijuterias e objetos decorativos com maestria herdada de gerações. As peças são vendidas em ateliês abertos ao público e na feira de artesanato que ocorre nos fins de semana.</p>
-      
+      <div class="cultura-bloco">
+        <img src="fotos/artesanato-sao-thome.jpg.webp" alt="Artesanato em pedra quartzito de São Thomé das Letras">
+        <div class="cultura-bloco-texto">
+          <h4>Artesanato em Pedra</h4>
+          <p>O artesanato local é fortemente marcado pelo uso da pedra-quartzito, o mesmo material que compõe as casas e ruas da cidade. Artesãos locais esculpem esculturas, porta-retratos, vasos, bijuterias e objetos decorativos com maestria herdada de gerações. As peças são vendidas em ateliês abertos ao público e na feira de artesanato que ocorre nos fins de semana.</p>
+        </div>
+      </div>
 
-      
-        <h4>Música e Arte</h4>
-        <p>São Thomé das Letras possui uma cena cultural vibrante e diversificada. Músicos, pintores e artistas plásticos de todo o Brasil escolheram a cidade para viver e produzir. É comum encontrar apresentações musicais ao vivo nas praças, exposições de arte em galerias improvisadas em casas de pedra e performances nas ruas nos fins de semana. Estilos como blues, folk, música étnica e MPB têm forte presença na cidade.</p>
-      
+      <div class="cultura-bloco">
+        <img src="fotos/musica-e-arte.jpg" alt="Música e arte em São Thomé das Letras">
+        <div class="cultura-bloco-texto">
+          <h4>Música e Arte</h4>
+          <p>São Thomé das Letras possui uma cena cultural vibrante e diversificada. Músicos, pintores e artistas plásticos de todo o Brasil escolheram a cidade para viver e produzir. É comum encontrar apresentações musicais ao vivo nas praças, exposições de arte em galerias improvisadas em casas de pedra e performances nas ruas nos fins de semana. Estilos como blues, folk, música étnica e MPB têm forte presença na cidade.</p>
+        </div>
+      </div>
 
-      
-        <h4>Espiritualidade como Cultura</h4>
-        <p>A espiritualidade faz parte do tecido cultural de São Thomé das Letras. Centros de meditação, espaços de yoga, grupos de estudos esotéricos e terapeutas holísticos estão espalhados por toda a cidade. Essa dimensão espiritual influencia diretamente as artes, a culinária e o modo de vida dos moradores, criando uma atmosfera de acolhimento e introspecção que os visitantes percebem logo ao chegar.</p>
-      
+      <div class="cultura-bloco">
+        <img src="fotos/espiritualidade.webp" alt="Espiritualidade em São Thomé das Letras">
+        <div class="cultura-bloco-texto">
+          <h4>Espiritualidade como Cultura</h4>
+          <p>A espiritualidade faz parte do tecido cultural de São Thomé das Letras. Centros de meditação, espaços de yoga, grupos de estudos esotéricos e terapeutas holísticos estão espalhados por toda a cidade. Essa dimensão espiritual influencia diretamente as artes, a culinária e o modo de vida dos moradores, criando uma atmosfera de acolhimento e introspecção que os visitantes percebem logo ao chegar.</p>
+        </div>
+      </div>
     </section>
-
   </main>
 
-  <nav>
+  <nav class="bottom-nav">
     <a href="pontos.html">← Pontos Turísticos</a>
     <a href="eventos-curiosidades.html">Eventos & Curiosidades →</a>
   </nav>
 
-  <footer>
+  <footer class="site-footer">
     <p>Guia Turístico de São Thomé das Letras · Sul de Minas Gerais</p>
   </footer>
 

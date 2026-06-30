@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  background-color: #F5EFE0;
+  color: #2C1F0E;
+  line-height: 1.7;
+}
+
+
+.site-header-simples {
+  background-color: #4A3728;
+  padding: 28px 40px;
+}
+
+.site-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #F5EFE0;
+  letter-spacing: 0.02em;
+  margin-bottom: 16px;
+}
+
+
+.site-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  font-family: 'Lato', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #F5EFE0;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid rgba(245, 239, 224, 0.45);
+  border-radius: 2px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  background-color: #8B6914;
+  border-color: #8B6914;
+  color: #F5EFE0;
+}
+
+
+.site-main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4A3728;
+  margin-bottom: 8px;
+}
+
+
+.section-eventos h3,
+.section-curiosidades h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: #4A3728;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #D4B483;
+}
+
+.evento-card {
+  display: flex;
+  background-color: #EDE5D0;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.evento-epoca {
+  background-color: #8B6914;
+  color: #F5EFE0;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  padding: 16px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  flex-shrink: 0;
+}
+
+.evento-corpo {
+  padding: 20px 24px;
+  flex: 1;
+}
+
+.evento-corpo h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  color: #4A3728;
+  margin-bottom: 10px;
+}
+
+.evento-corpo img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.evento-corpo p {
+  font-size: 0.95rem;
+  color: #2C1F0E;
+  margin-bottom: 8px;
+}
+
+.evento-corpo p:last-child {
+  margin-bottom: 0;
+}
+
+.curiosidade-item {
+  border-left: 3px solid #8B6914;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  background-color: #EDE5D0;
+}
+
+.curiosidade-item h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: #4A3728;
+  margin-bottom: 8px;
+}
+
+.curiosidade-item h4::before {
+  content: "✦ ";
+  color: #8B6914;
+  font-size: 0.8rem;
+}
+
+.curiosidade-item p {
+  font-size: 0.95rem;
+  color: #2C1F0E;
+}
+
+.bottom-nav {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 40px 40px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #D4B483;
+}
+
+.bottom-nav a {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #8B6914;
+  text-decoration: none;
+}
+
+.bottom-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-footer {
+  background-color: #4A3728;
+  color: #D4B483;
+  text-align: center;
+  font-size: 0.8rem;
+  font-family: 'Lato', sans-serif;
+  letter-spacing: 0.05em;
+  padding: 20px 40px;
+}
+
+@media (max-width: 600px) {
+  .site-title {
+    font-size: 2rem;
+  }
+
+  .site-header-simples {
+    padding: 20px;
+  }
+
+  .site-main {
+    padding: 32px 20px;
+  }
+
+  .bottom-nav {
+    padding: 24px 20px 32px;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.page-intro {
+  margin-bottom: 0;
+}

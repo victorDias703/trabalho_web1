@@ -3,68 +3,82 @@
 <head>
   <meta charset="UTF-8"/>
   <title>São Thomé das Letras - Pontos Turísticos</title>
+  <link rel="icon" href="fotos/mapa.png">
+  <link rel="stylesheet" href="CSS/style-pontos.css">
 </head>
 <body>
 
-  <header>
-    <h1>São Thomé das Letras</h1>
-    <nav>
+  <header class="site-header-simples">
+    <h1 class="site-title">São Thomé das Letras</h1>
+    <nav class="site-nav">
       <a href="index.html">Início</a>
-      <a href="pontos.html">Pontos Turísticos</a>
+      <a href="pontos.html" aria-current="page">Pontos Turísticos</a>
       <a href="gastronomia-cultura.html">Gastronomia & Cultura</a>
       <a href="eventos-curiosidades.html">Eventos & Curiosidades</a>
+      <a href="contatos.html">Contatos</a>
     </nav>
   </header>
 
-  <main>
+  <main class="site-main">
+    <div>
+      <h2 class="page-title">Pontos Turísticos</h2>
+      <p class="page-intro">Os lugares mais belos e misteriosos da cidade.</p>
+    </div>
 
-    <h2>Pontos Turísticos</h2>
-    <p>Os lugares mais belos e misteriosos da cidade.</p>
+    <section class="pontos-grid">
+      <div class="ponto-card">
+        <img src="fotos/igreja.webp" alt="Igreja Matriz de São Thomé">
+        <div class="ponto-card-corpo">
+          <h3>Igreja Matriz de São Thomé</h3>
+          <p>Construída inteiramente com pedras de quartzito extraídas da própria região, a Igreja Matriz é o símbolo maior da cidade. Sua arquitetura simples e robusta reflete a cultura local e domina a praça central, sendo ponto de encontro de moradores e turistas. Ao redor da igreja, a Praça da Matriz oferece uma vista deslumbrante das montanhas e do vale.</p>
+          <span class="ponto-detalhe">Centro histórico da cidade</span>
+        </div>
+      </div>
 
-    
-      <h3>Igreja Matriz de São Tomé</h3>
-      <p>Construída inteiramente com pedras de quartzito extraídas da própria região, a Igreja Matriz é o símbolo maior da cidade. Sua arquitetura simples e robusta reflete a cultura local e domina a praça central, sendo ponto de encontro de moradores e turistas. Ao redor da igreja, a Praça da Matriz oferece uma vista deslumbrante das montanhas e do vale.</p>
-      <p><strong>Localização:</strong> Centro histórico da cidade</p>
-    
+      <div class="ponto-card">
+        <img src="fotos/vale-das-borboletas.jpg" alt="Cachoeira do Flávio">
+        <div class="ponto-card-corpo">
+          <h3>Cachoeira do Flávio</h3>
+          <p>Uma das cachoeiras mais visitadas da região, com queda d'água de cerca de 15 metros formando uma piscina natural de águas cristalinas. A trilha de acesso atravessa mata nativa e exige cerca de 30 minutos de caminhada moderada. Ideal para banho e contemplação da natureza exuberante do cerrado mineiro.</p>
+          <span class="ponto-detalhe">Aproximadamente 3 km do centro</span>
+        </div>
+      </div>
 
-    
-      <h3>Cachoeira do Flávio</h3>
-      <p>Uma das cachoeiras mais visitadas da região, com queda d'água de cerca de 15 metros formando uma piscina natural de águas cristalinas. A trilha de acesso atravessa mata nativa e exige cerca de 30 minutos de caminhada moderada. Ideal para banho e contemplação da natureza exuberante do cerrado mineiro.</p>
-      <p><strong>Distância do centro:</strong> Aproximadamente 3 km</p>
-    
+      <div class="ponto-card">
+        <img src="fotos/gruta-sobradinho.jpg" alt="Gruta do Sobradinho">
+        <div class="ponto-card-corpo">
+          <h3>Gruta do Sobradinho</h3>
+          <p>Uma das grutas mais famosas e misteriosas da cidade. Segundo a lenda local, no interior da gruta existe um portal que leva a uma civilização subterrânea chamada "Agharta". Visitantes de todo o mundo vêm até aqui em busca de experiências espirituais. A gruta apresenta formações rochosas impressionantes e uma atmosfera verdadeiramente singular.</p>
+          <span class="ponto-detalhe">Dica: leve uma lanterna</span>
+        </div>
+      </div>
 
-    
-      <h3>Gruta do Sobradinho</h3>
-      <p>Uma das grutas mais famosas e misteriosas da cidade. Segundo a lenda local, no interior da gruta existe um portal que leva a uma civilização subterrânea chamada "Agharta". Visitantes de todo o mundo vêm até aqui em busca de experiências espirituais. A gruta apresenta formações rochosas impressionantes e uma atmosfera verdadeiramente singular.</p>
-      <p><strong>Dica:</strong> Leve uma lanterna para explorar o interior</p>
-    
+      <div class="ponto-card">
+        <img src="fotos/mirante.jpg" alt="Mirante da Cidade">
+        <div class="ponto-card-corpo">
+          <h3>Mirante da Cidade</h3>
+          <p>Do alto do mirante, é possível contemplar toda a cidade de São Thomé das Letras e o vasto vale do Rio Grande ao fundo. O pôr do sol visto daqui é considerado um dos mais bonitos de Minas Gerais, tingindo o céu e as pedras de tons dourados e alaranjados. Muito frequentado por fotógrafos e casais.</p>
+          <span class="ponto-detalhe">Melhor horário: 17h</span>
+        </div>
+      </div>
 
-    
-      <h3>Mirante da Cidade</h3>
-      <p>Do alto do mirante, é possível contemplar toda a cidade de São Thomé das Letras e o vasto vale do Rio Grande ao fundo. O pôr do sol visto daqui é considerado um dos mais bonitos de Minas Gerais, tingindo o céu e as pedras de tons dourados e alaranjados. Muito frequentado por fotógrafos e casais.</p>
-      <p><strong>Melhor horário:</strong> Final de tarde, por volta das 17h</p>
-    
-
-    
-      <h3>Pedra da Bruxa</h3>
-      <p>Formação rochosa gigantesca que se destaca na paisagem da cidade. A pedra recebeu esse nome devido às histórias de rituais e encontros místicos que ocorriam em suas proximidades. A subida até o topo recompensa com uma vista panorâmica privilegiada de toda a região serrana.</p>
-      <p><strong>Nível de trilha:</strong> Moderado</p>
-    
-
-    
-      <h3>Cachoeira da Lua</h3>
-      <p>Queda d'água que desce por lajes de quartzito formando piscinas naturais em diferentes níveis. O nome vem do brilho que as pedras molhadas exibem sob a luz da lua cheia. Uma das atrações mais românticas e procuradas por quem visita a cidade.</p>
-      <p><strong>Entrada:</strong> Cobrada — verifique valores na entrada da cidade</p>
-    
-
+      <div class="ponto-card">
+        <img src="fotos/pedra_bruxa.jpg" alt="Pedra da Bruxa">
+        <div class="ponto-card-corpo">
+          <h3>Pedra da Bruxa</h3>
+          <p>Formação rochosa gigantesca que se destaca na paisagem da cidade. A pedra recebeu esse nome devido às histórias de rituais e encontros místicos que ocorriam em suas proximidades. A subida até o topo recompensa com uma vista panorâmica privilegiada de toda a região serrana.</p>
+          <span class="ponto-detalhe">Trilha moderada</span>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <nav>
+  <nav class="bottom-nav">
     <a href="index.html">← Voltar ao Início</a>
     <a href="gastronomia-cultura.html">Gastronomia & Cultura →</a>
   </nav>
 
-  <footer>
+  <footer class="site-footer">
     <p>Guia Turístico de São Thomé das Letras · Sul de Minas Gerais</p>
   </footer>
 

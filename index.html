@@ -3,50 +3,76 @@
 <head>
   <meta charset="UTF-8"/>
   <title>São Thomé das Letras - Início</title>
+  <link rel="icon" href="fotos/mapa.png">
+  <link rel="stylesheet" href="CSS/style-inicio.css">
 </head>
 <body>
 
-  <header>
-    <h1>São Thomé das Letras</h1>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="pontos.html">Pontos Turísticos</a>
-      <a href="gastronomia-cultura.html">Gastronomia & Cultura</a>
-      <a href="eventos-curiosidades.html">Eventos & Curiosidades</a>
-    </nav>
+  <header class="site-header">
+    <img src="fotos/letreiro.jpg" alt="" class="header-bg">
+    <div class="header-overlay"></div>
+    <div class="header-content">
+      <h1 class="site-title">São Thomé das Letras</h1>
+      <nav class="site-nav">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="pontos.html">Pontos Turísticos</a>
+        <a href="gastronomia-cultura.html">Gastronomia & Cultura</a>
+        <a href="eventos-curiosidades.html">Eventos & Curiosidades</a>
+        <a href="contatos.html">Contatos</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="site-main">
 
-    <section>
+    <div class="section-intro">
       <h2>Bem-vindo à Cidade das Pedras</h2>
       <p>São Thomé das Letras é um município do sul de Minas Gerais que encanta visitantes de todo o Brasil e do mundo. Famosa por suas construções em pedra-quartzito, pela atmosfera mística e pelas belezas naturais, a cidade carrega uma energia singular que atrai tanto aventureiros quanto buscadores espirituais.</p>
       <p>Localizada no alto da Serra de São Tomé, a cidade oferece visuais de tirar o fôlego, grutas repletas de lendas, cachoeiras cristalinas e uma gastronomia artesanal que mistura a tradição mineira com influências naturebas.</p>
       <p>Com pouco mais de 7 mil habitantes, São Thomé das Letras é considerada um dos centros místicos mais importantes da América Latina. Seu nome vem das gravações rupestres encontradas nas pedras locais — inscrições que até hoje guardam segredos não totalmente decifrados.</p>
-    </section>
+    </div>
 
-    <section>
+    <div class="section-info">
       <h3>Informações Rápidas</h3>
-      <ul>
-        <li><strong>Altitude:</strong> 1.430 m</li>
-        <li><strong>Habitantes:</strong> aproximadamente 7 mil</li>
-        <li><strong>Estado:</strong> Minas Gerais</li>
-        <li><strong>Destaque:</strong> Um dos maiores centros místicos da América Latina</li>
-      </ul>
-    </section>
+      <table class="info-table">
+        <thead>
+          <tr>
+            <th>Dado</th>
+            <th>Informação</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Altitude</td>
+            <td>1.430 m</td>
+          </tr>
+          <tr>
+            <td>Habitantes</td>
+            <td>Aproximadamente 7 mil</td>
+          </tr>
+          <tr>
+            <td>Estado</td>
+            <td>Minas Gerais</td>
+          </tr>
+          <tr>
+            <td>Destaque</td>
+            <td>Um dos maiores centros místicos da América Latina</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <section>
+    <div class="section-explore">
       <h3>Explore a Cidade</h3>
-      <ul>
+      <ul class="explore-list">
         <li><a href="pontos.html">Pontos Turísticos</a> — Grutas, cachoeiras, mirantes e as construções de pedra que definem a paisagem única da cidade.</li>
         <li><a href="gastronomia-cultura.html">Gastronomia & Cultura</a> — Culinária mineira com toques naturebas, artesanato em pedra e a rica vida cultural local.</li>
         <li><a href="eventos-curiosidades.html">Eventos & Curiosidades</a> — Festivais, encontros espirituais e os mistérios que envolvem a cidade mais enigmática de Minas.</li>
       </ul>
-    </section>
-
+    </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>Guia Turístico de São Thomé das Letras · Sul de Minas Gerais</p>
   </footer>
 
